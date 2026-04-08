@@ -1,0 +1,436 @@
+.sublease-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.sublease-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+.sublease-card {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 16px;
+  background: var(--color-card-bg);
+  box-shadow: 0 2px 4px var(--color-shadow);
+}
+.sublease-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.sublease-tag {
+  background: var(--color-info-bg);
+  color: var(--color-info);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.sublease-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-success);
+}
+.sublease-location {
+  margin: 8px 0;
+  font-size: 16px;
+  color: var(--color-text);
+  font-weight: 500;
+}
+.sublease-dates {
+  font-size: 14px;
+  color: var(--color-text-light);
+  margin-bottom: 6px;
+}
+.sublease-description {
+  font-size: 14px;
+  color: var(--color-text-light);
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+.sublease-form {
+  background: var(--color-card-bg);
+  margin: 30px auto;
+  padding: 28px;
+  border-radius: 8px;
+  max-width: 600px;
+  box-shadow: 0 2px 4px var(--color-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.sublease-form input,
+.sublease-form textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  font-size: 14px;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+}
+.sublease-form input:focus,
+.sublease-form textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+.sublease-button-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+.post-sublease-btn {
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  box-shadow: 0 2px 4px var(--color-shadow-hover);
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+.post-sublease-btn:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+.sublease-placeholder {
+  background: var(--color-card-bg);
+  border-radius: 12px;
+  padding: 60px 40px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px var(--color-shadow);
+}
+.sublease-placeholder p {
+  font-size: 1.2rem;
+  color: var(--color-text-light);
+  margin: 10px 0;
+}
+
+/* Comments Section Styles */
+.comments-section {
+  margin-top: 16px;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 12px;
+}
+.comments-toggle-btn {
+  width: 100%;
+  background-color: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.2s ease;
+}
+.comments-toggle-btn:hover {
+  background-color: #ececec;
+}
+.toggle-icon {
+  font-size: 12px;
+  margin-left: 8px;
+  color: #666;
+}
+.comments-container {
+  margin-top: 12px;
+  background-color: #fafafa;
+  border-radius: 6px;
+  padding: 12px;
+  animation: slideDown 0.2s ease-out;
+}
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.comment-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.comment-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: white;
+}
+.comment-input:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.1);
+}
+.comment-submit-btn {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.comment-submit-btn:hover {
+  background-color: #1565c0;
+}
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.no-comments {
+  text-align: center;
+  color: #999;
+  font-size: 13px;
+  padding: 20px;
+  font-style: italic;
+}
+.comment {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px;
+  animation: fadeIn 0.3s ease-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+.comment-author {
+  font-weight: 600;
+  font-size: 13px;
+  color: #1976d2;
+}
+.comment-timestamp {
+  font-size: 11px;
+  color: #999;
+}
+.comment-text {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.4;
+  margin-bottom: 8px;
+  word-wrap: break-word;
+}
+.comment-delete-btn {
+  background-color: transparent;
+  border: 1px solid #d32f2f;
+  color: #d32f2f;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.comment-delete-btn:hover {
+  background-color: #d32f2f;
+  color: white;
+}
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.field-error {
+  color: #d32f2f;
+  font-size: 12px;
+  text-align: left;
+}
+.sublease-form input.input-error,
+.sublease-form textarea.input-error {
+  border-color: #d32f2f;
+}
+.sublease-success {
+  background-color: var(--color-success, #2e7d32);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  max-width: 600px;
+  margin: 16px auto;
+  animation: fadeIn 0.3s ease-out;
+}
+.comment-input-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.comment-error {
+  color: #d32f2f;
+  font-size: 12px;
+  text-align: left;
+}
+.comment-input.input-error {
+  border-color: #d32f2f;
+}
+.comment-success {
+  color: var(--color-success, #2e7d32);
+  font-size: 12px;
+  text-align: left;
+}
+.delete-confirm {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #d32f2f;
+  font-weight: 500;
+}
+.delete-confirm-btn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.delete-confirm-btn:hover {
+  background-color: #b71c1c;
+}
+.delete-cancel-btn {
+  background-color: transparent;
+  border: 1px solid var(--color-border, #ccc);
+  color: var(--color-text, #333);
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.delete-cancel-btn:hover {
+  background-color: var(--color-border, #e0e0e0);
+}
+
+/* Image upload input */
+.image-upload-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--color-text);
+  font-weight: 500;
+}
+.image-upload-label input[type="file"] {
+  padding: 8px;
+  border: 1px dashed var(--color-border);
+  border-radius: 6px;
+  background: var(--color-input-bg);
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--color-text-light);
+}
+.image-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 8px;
+}
+.image-preview {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+}
+.card-image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.card-image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+}
+.sublease-login-prompt {
+  background-color: var(--color-info-bg);
+  color: var(--color-info);
+  border: 1px solid var(--color-info);
+  border-radius: 8px;
+  padding: 14px 24px;
+  font-size: var(--font-size-base);
+  display: inline-block;
+}
+
+.sublease-error {
+  background-color: var(--color-error-bg);
+  color: var(--color-error);
+  border: 1px solid var(--color-error);
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: var(--font-size-sm);
+  max-width: 600px;
+  margin: 12px auto;
+  text-align: center;
+}
+
+.sublease-card-title {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.sublease-author {
+  font-size: var(--font-size-sm);
+  color: var(--color-muted);
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.post-delete-btn {
+  background: none;
+  border: 1px solid var(--color-error);
+  color: var(--color-error);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.post-delete-btn:hover {
+  background-color: var(--color-error);
+  color: white;
+}
+
+.author-email {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.comment-author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.comment-author-email {
+  font-size: 11px;
+  color: #888;
+  font-style: italic;
+  font-weight: 400;
+}

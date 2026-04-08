@@ -1,0 +1,31 @@
+.listing-list {
+  margin-top: 20px;
+}
+
+.listing-count {
+  margin-bottom: 16px;
+  color: var(--color-text-light);
+  font-size: 14px;
+}
+
+.listing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.listing-status {
+  text-align: center;
+  padding: 40px;
+  color: var(--color-text-light);
+  background: var(--color-background-alt);
+  border-radius: 8px;
+}
+
+.listing-error {
+  text-align: center;
+  padding: 20px;
+  color: var(--color-error);
+  background: var(--color-error-bg);
+  border-radius: 8px;
+}

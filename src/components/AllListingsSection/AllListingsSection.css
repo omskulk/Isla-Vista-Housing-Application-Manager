@@ -1,0 +1,276 @@
+.all-listings-section {
+  padding: var(--spacing-xl) var(--spacing-md);
+  background-color: var(--color-background-alt);
+}
+
+.all-listings-content {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.all-listings-title {
+  font-size: var(--font-size-2xl);
+  color: var(--color-text);
+  margin-bottom: var(--spacing-xs);
+}
+
+.all-listings-subtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-lg);
+}
+
+.all-listings-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.all-listings-share-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.all-listings-share-btn,
+.all-listings-copy-btn {
+  border: 1px solid var(--color-primary);
+  background: transparent;
+  color: var(--color-primary);
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.all-listings-share-btn:hover:not(:disabled),
+.all-listings-copy-btn:hover:not(:disabled) {
+  background: var(--color-primary);
+  color: white;
+}
+
+.all-listings-copy-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.all-listings-selected-count {
+  font-size: 13px;
+  color: var(--color-text-light);
+}
+
+.all-listings-share-message {
+  margin: 0 auto 12px;
+  max-width: 640px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: var(--color-info-bg);
+  color: var(--color-info);
+  font-size: 14px;
+}
+
+.all-listings-load-btn {
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.all-listings-load-btn:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.all-listings-load-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.all-listings-scrape-btn {
+  background: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.all-listings-scrape-btn:hover:not(:disabled) {
+  background: var(--color-primary);
+  color: white;
+}
+
+.all-listings-scrape-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.all-listings-meta {
+  color: var(--color-text-light);
+  font-size: 14px;
+}
+
+.all-listings-error {
+  padding: 16px;
+  margin-bottom: 16px;
+  background: var(--color-error-bg);
+  color: var(--color-error);
+  border-radius: 8px;
+}
+
+.all-listings-filters {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.filters-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  justify-content: center;
+}
+
+.filters-row:last-of-type {
+  margin-bottom: 0;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.filter-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.filter-input {
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 14px;
+  min-width: 80px;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+}
+
+.filter-number {
+  width: 90px;
+}
+
+.filter-select {
+  cursor: pointer;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+  min-width: 100px;
+}
+
+.filters-sources {
+  align-items: flex-start;
+}
+
+.filters-sources .filter-label {
+  flex-basis: 100%;
+}
+
+.source-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.source-chip {
+  padding: 6px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  font-size: 13px;
+  background: var(--color-card-bg);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.source-chip:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.source-chip.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+.filter-hint {
+  font-size: 12px;
+  color: var(--color-text-light);
+  flex-basis: 100%;
+  margin-top: 4px;
+}
+
+.clear-filters-btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-card-bg);
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--color-text-light);
+}
+
+.clear-filters-btn:hover {
+  background: var(--color-background-alt);
+  color: var(--color-text);
+}
+
+.all-listings-count-summary {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: var(--color-text-light);
+}
+
+@media (max-width: 600px) {
+  .all-listings-section {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+
+  .all-listings-title {
+    font-size: var(--font-size-xl);
+  }
+
+  .filters-row {
+    gap: 12px;
+  }
+
+  .filter-number {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .filter-select {
+    min-width: unset;
+    width: 100%;
+  }
+}

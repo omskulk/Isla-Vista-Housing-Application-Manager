@@ -1,0 +1,139 @@
+.about-section {
+  padding: var(--spacing-xl) var(--spacing-md);
+  background-color: var(--color-background);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.about-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.about-content {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.about-title {
+  font-size: var(--font-size-2xl);
+  color: #ffffff;
+  margin-bottom: var(--spacing-md);
+  min-height: 1.2em;
+}
+
+.typing-cursor {
+  animation: blink 0.7s infinite;
+  font-weight: 100;
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
+
+.about-description {
+  font-size: var(--font-size-lg);
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 800px;
+  margin: 0 auto var(--spacing-lg);
+  line-height: 1.6;
+  opacity: 0;
+  transform: translateY(-30px);
+}
+
+.about-description.waterfall-visible {
+  animation: waterfall 0.6s ease-out forwards;
+}
+
+@keyframes waterfall {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+}
+
+.about-feature {
+  padding: var(--spacing-md);
+  background-color: var(--color-background-alt);
+  border-radius: 8px;
+  opacity: 0;
+  transform: translateX(-30px);
+}
+
+.about-feature.slide-in {
+  animation: slideInLeft 0.5s ease-out forwards;
+}
+
+@keyframes slideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.about-feature h3 {
+  font-size: var(--font-size-lg);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.about-feature p {
+  font-size: var(--font-size-base);
+  color: var(--color-text-light);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .about-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .about-section {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+
+  .about-title {
+    font-size: var(--font-size-xl);
+  }
+
+  .about-description {
+    font-size: var(--font-size-base);
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+}
